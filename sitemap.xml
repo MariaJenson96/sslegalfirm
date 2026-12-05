@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.example.com/</loc><lastmod>2026-12-05</lastmod><priority>1.0</priority></url>
+  <url><loc>https://www.example.com/articles.html</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.example.com/practice-areas/civil-litigation.html</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/practice-areas/criminal-law.html</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/practice-areas/family-law.html</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/practice-areas/property-real-estate.html</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/practice-areas/corporate-commercial.html</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/practice-areas/consumer-protection.html</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/practice-areas/documentation-drafting.html</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/practice-areas/legal-consultation.html</loc><lastmod>2026-12-05</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.example.com/articles/understanding-property-rights.html</loc><lastmod>2026-10-28</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.example.com/articles/legal-rights-every-citizen-should-know.html</loc><lastmod>2026-10-14</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.example.com/articles/family-law-understanding-legal-procedures.html</loc><lastmod>2026-09-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.example.com/articles/consumer-protection-laws.html</loc><lastmod>2026-09-12</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.example.com/articles/understanding-civil-litigation.html</loc><lastmod>2026-08-26</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.example.com/articles/legal-documentation-and-agreements.html</loc><lastmod>2026-08-08</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.example.com/articles/cheque-dishonour-section-138.html</loc><lastmod>2026-07-22</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.example.com/articles/making-a-valid-will.html</loc><lastmod>2026-07-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.example.com/privacy-policy.html</loc><lastmod>2026-12-05</lastmod><priority>0.3</priority></url>
+  <url><loc>https://www.example.com/terms.html</loc><lastmod>2026-12-05</lastmod><priority>0.3</priority></url>
+</urlset>
